@@ -1,1 +1,1 @@
-Welcome to the chuchipirat wiki!
+# Hier wird dir geholfen.
