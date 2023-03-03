@@ -1,3 +1,3 @@
-* Rezepte
-  * Rezepte suchen
-  * Rezepte anlegen
+- [Rezepte](Rezepte.md)
+  - Rezepte suchen
+  - Rezepte anlegen
