@@ -1,3 +1,3 @@
-- [Rezepte](Rezepte.md)
+- [Rezepte](https://github.com/gcettuzz/chuchipirat/wiki/Rezepte)
   - Rezepte suchen
   - Rezepte anlegen
