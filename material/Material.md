@@ -19,7 +19,8 @@ Nicht jede Lagerküche ist gleich gut ausgerüstet. Durch das Hinterlegen von so
 
 Der Dialog _Material anlegen_, ermöglicht es dir fehlendes Material anzulegen. Neues Material ist immer für alle User des chuchipirat nutzbar.
 
-
-![Popup Material anlegen](https://raw.githubusercontent.com/wiki/gcettuzz/chuchipirat/material/create_material.png)
+<kbd>
+![Popup Material anlegen](./create_material.png)
+</kbd>
 
 Gib bei der Neuerstellung den Namen und den Materialtyp an. Sobald du auf _Speichern_ klickst, wird das neu erstellte Material im Rezept übernommen.
