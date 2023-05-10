@@ -1,6 +1,4 @@
-# Material 
-
-Verschiedene Rezepte benötigen Materialien, die nicht immer in einer Lagerküche vorzufinden sind. Darum kannst du bei den Rezepten benötigtes Material hinterlegen, welches dann auch in die Einkaufsliste oder Materialliste angezeigt wird.
+``Verschiedene Rezepte benötigen Materialien, die nicht immer in einer Lagerküche vorzufinden sind. Darum kannst du bei den Rezepten benötigtes Material hinterlegen, welches dann auch in die Einkaufsliste oder Materialliste angezeigt wird.
 
 ## Materialtyp
 
