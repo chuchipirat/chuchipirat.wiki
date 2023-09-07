@@ -32,7 +32,7 @@ chuchipirat</span>.
 
 bla bla bla
 
-- Anlass anlegen
+- [[Anlass erstellen]]
 
 # [Menüplan]()
 
