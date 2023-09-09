@@ -8,3 +8,5 @@
 > Critical content demanding immediate user attention due to potential risks.
 
 Beispieltext
+
+This sentence uses `$` delimiters to show math inline:  $\sqrt{3x-1}+(1+x)^2$
